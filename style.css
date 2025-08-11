@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #000;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+.half {
+  height: 50vh;
+  overflow-y: scroll;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.history {
+  font-size: 2em;
+  width: 100%;
+  text-align: center;
+}
+.upside-down {
+  transform: rotate(180deg);
+}
+#controls {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  z-index: 10;
+}
+.indicator {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: gray;
+}
+.indicator.listening {
+  background: green;
+}
+.indicator.answering {
+  background: blue;
+}
+.indicator.muted {
+  background: gray;
+}
