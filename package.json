@@ -1,0 +1,8 @@
+{
+  "name": "chatgpt-de-fr-translator",
+  "version": "1.0.0",
+  "description": "Live German-French voice translator web app",
+  "scripts": {
+    "test": "echo 'No tests specified'"
+  }
+}
